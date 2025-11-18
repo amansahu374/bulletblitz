@@ -1,0 +1,26 @@
+# Blender MTL File: 'Launcher.blend'
+# Material Count: 2
+
+newmtl Launcher
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd textures\Launcher - Normal.jpg
+map_Bump textures\\Launcher - Normal.jpg
+
+newmtl Launcher_NONE
+Ns 96.078431
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Bump textures\\Launcher - Normal.jpg
+map_Kd textures\\Launcher - Diffuse - Blue.jpg

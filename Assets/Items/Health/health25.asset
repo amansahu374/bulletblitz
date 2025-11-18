@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2aaf925e17f09bc4eb215d3b29eeff3b, type: 3}
+  m_Name: health25
+  m_EditorClassIdentifier: 
+  health: 3
+  image: {fileID: 21300000, guid: e5ce392b932263540a7967e8da916e2b, type: 3}
+  model: {fileID: 1640561498964658412, guid: 55f7b62585f7df443a610010a73f412d, type: 3}

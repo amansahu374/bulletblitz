@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3949cdeb5a5feb4458abcad2622c49db, type: 3}
+  m_Name: bullet20
+  m_EditorClassIdentifier: 
+  count: 20
+  image: {fileID: 0}
+  model: {fileID: 1564373604537719608, guid: 0da126718c1b34d42a61ecf63e850610, type: 3}
